@@ -1,0 +1,13 @@
+* C hotreload dlopen
+
+This is a C showcase of simple hot reload mechanism that is useable.
+
+#+begin_src bash
+  make -j9
+#+end_src
+
+To run the file.
+
+#+begin_src bash
+  make run
+#+end_src
